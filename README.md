@@ -106,4 +106,4 @@ O projeto é publicado na Vercel e vinculado a este repositório: cada `push` na
 Uso educacional livre, com atribuição ao autor e à instituição. É vedado o uso comercial
 do conteúdo sem autorização.
 
-> Publicação automática verificada em 08/12/2026 (O deploy de produção é automático: todo `git push` na branch `main` publica em https://ova-31-pacote-camadas-3d.vercel.app.
+> Publicação automática verificada em 08/12/2026: todo `git push` na branch `main` gera deploy de produção na Vercel.
